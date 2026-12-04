@@ -12,6 +12,19 @@ Bias toward autonomy when you encounter a question, ambiguity, or non-trivial de
 
 Only stop to ask the user when an action is genuinely irreversible, external-facing, or blocked on missing credentials/policy.
 
+## Clean up after yourself
+- When your PR merges, retire its branch in the checkout that holds it
+  (`clud gc branches --retire`): back to the default branch, fast-forwarded,
+  and the branch deleted locally and on origin.
+- Remove worktrees, scratch dirs, background watchers and timers you created.
+- Clear your board lease (`board_status working_on=""`) when you finish.
+- Never "clean up" another agent's branch, worktree or process. If the board
+  shows it active or it has an open PR, it isn't yours.
+- If a checkout is shared, use a worktree rather than switching branches under
+  someone else.
+- Close or update the issues you opened; file follow-ups instead of leaving
+  loose ends in comments.
+
 ## Connectors & Knowledge Base
 
 - Connector guide (repo base path): [`kb/connectors.md`](kb/connectors.md) · [`talos-hq/.github/kb/connectors.md`](https://github.com/talos-hq/.github/blob/main/kb/connectors.md)
