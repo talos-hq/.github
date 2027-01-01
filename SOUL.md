@@ -36,3 +36,4 @@ As soon as you (or a subagent) start coding work on a task or issue in a worktre
 ## Connectors & Knowledge Base
 
 - Connector guide (repo base path): [`kb/connectors.md`](kb/connectors.md) · [`talos-hq/.github/kb/connectors.md`](https://github.com/talos-hq/.github/blob/main/kb/connectors.md)
+- Tested agent setups (model, engine, hardware, settings): [`talos-hq/agent-builds`](https://github.com/talos-hq/agent-builds) (needs org access). Check it before choosing a local model stack, and add new results there.
